@@ -2,7 +2,7 @@
 
 ## Task
 
-Your task is to prepare a simple system for working with 2D points in a Cartesian coordinate system.The system should allow registering points and calculating the Euclidean distance between two points.
+Your task is to prepare a simple system for working with 2D points in a Cartesian coordinate system.
 
 ## Requirements
 
